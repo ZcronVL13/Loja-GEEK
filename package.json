@@ -13,7 +13,11 @@
     "db:status": "dbmate status"
   },
   "dependencies": {
-    "better-sqlite3": "^13.2.0"
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
   },
   "devDependencies": {
     "dbmate": "latest"
